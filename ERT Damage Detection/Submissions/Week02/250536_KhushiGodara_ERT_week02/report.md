@@ -6,9 +6,11 @@
 A real experiment gives `dv` (with noise). We keep `dv_clean` (without noise) to study the physics without noise masking the signal.
 
 ## Q-A3
+![Figure 1](figures/fig1.png)
 Crack-like (lower conductivity) and moisture-like (higher conductivity) defects produce opposite-sign voltage shifts across the same electrode pairs.
 
 ## Q-B2
+![Figure 2](figures/fig2.png)
 - Median `peak` (`dist < 0.3`): 0.00390697
 - Median `peak` (`dist > 0.7`): 0.0517906
 - Ratio (outer / inner): 13.26 (lower than the lecture's ~20x single-defect example, showing the same trend that edge defects are sensed much more strongly than centre defects)
@@ -16,6 +18,7 @@ Crack-like (lower conductivity) and moisture-like (higher conductivity) defects 
 - Distances: `[0.435, 0.133, 0.283, 0.335, 0.326, 0.231, 0.1, 0.236, 0.364, 0.319, 0.156, 0.231, 0.138, 0.247, 0.074, 0.197, 0.362, 0.159, 0.141, 0.104, 0.154]`
 
 ## Q-C1
+![Figure 3](figures/fig3.png)
 - Baseline: 0.5454
 - Test error at smallest `lambda` (`1e-10`): 1.2665
 - Best test error: 0.5448 (`lambda = 1.00e+00`)
@@ -23,6 +26,7 @@ Crack-like (lower conductivity) and moisture-like (higher conductivity) defects 
 Raw signed `dv` cannot beat the baseline because crack and moisture defects at the same location produce opposite-sign voltage changes, so a linear model cannot map both to the same `(x, y)`.
 
 ## Q-C2
+![Figure 4](figures/fig4.png)
 - Smallest `lambda` (`1e-10`): train = 0.0000, test = 0.8115
 - Best `lambda` (`1.00e-02`): train = 0.2801, test = 0.2848
 - Largest `lambda` (`1e+02`): train = 0.5610, test = 0.5443
